@@ -234,3 +234,7 @@ tools/bench_vs_llama.sh /path/model.gguf 512 128 2    # malkin vs llama.cpp, bac
 3. Architectures: `qwen3moe`, Gemma, gpt-oss (MXFP4); tool calling, Jinja chat templates.
 
 MIT. Sibling project for NVIDIA Blackwell GPUs: [imp](https://github.com/kekzl/imp).
+
+## Author
+
+Built by [Raph](https://github.com/kekzl), who also runs [AImeric](https://aimeric.de/?utm_source=github): online training on AI literacy, cyber security and data protection for companies (in German).
